@@ -1,0 +1,15 @@
+# ── 캐릭터 매칭 (CLIP 임베딩) ──
+open-clip-torch==2.26.1
+torch>=2.1.0
+torchvision>=0.16.0
+Pillow>=10.0.0
+numpy>=1.24.0
+
+# ── 캐릭터화 이미지 생성 (Stable Diffusion + IP-Adapter) ──
+diffusers>=0.27.0
+transformers>=4.38.0
+accelerate>=0.27.0
+safetensors>=0.4.0
+
+# ── 유틸리티 ──
+scipy>=1.11.0

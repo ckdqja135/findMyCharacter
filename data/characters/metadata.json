@@ -1,0 +1,67 @@
+[
+  {
+    "id": "heartsping",
+    "name": "하츄핑",
+    "thumbnail": "/thumbnails/heartsping.png",
+    "description": "사랑스럽고 밝은 분홍색 캐릭터. 하트 모양 장식.",
+    "style": {
+      "dominant_colors": ["#FF69B4", "#FFB6C1", "#FFF0F5"],
+      "eye_style": "큰 반짝이는 눈, 하트 하이라이트",
+      "line_style": "부드러운 둥근 외곽선",
+      "background": "파스텔 핑크 배경, 하트 패턴",
+      "prompt_keywords": "cute chibi character, big sparkling eyes, heart-shaped accessories, pastel pink color scheme, soft round lineart, kawaii style, magical girl aesthetic"
+    }
+  },
+  {
+    "id": "lolloping",
+    "name": "바로핑",
+    "thumbnail": "/thumbnails/lolloping.png",
+    "description": "정의감 넘치는 파란색 캐릭터. 별 모양 장식.",
+    "style": {
+      "dominant_colors": ["#4169E1", "#87CEEB", "#F0F8FF"],
+      "eye_style": "날카롭고 용감한 눈",
+      "line_style": "깔끔한 직선적 외곽선",
+      "background": "파스텔 블루 배경, 별 패턴",
+      "prompt_keywords": "cute chibi character, determined bright eyes, star-shaped accessories, pastel blue color scheme, clean lineart, brave heroic pose, kawaii style"
+    }
+  },
+  {
+    "id": "happyping",
+    "name": "해핑",
+    "thumbnail": "/thumbnails/happyping.png",
+    "description": "항상 웃고 있는 노란색 캐릭터. 해바라기 장식.",
+    "style": {
+      "dominant_colors": ["#FFD700", "#FFF8DC", "#FFFACD"],
+      "eye_style": "초승달 모양 웃는 눈",
+      "line_style": "부드럽고 따뜻한 외곽선",
+      "background": "파스텔 옐로우 배경, 꽃 패턴",
+      "prompt_keywords": "cute chibi character, happy smiling crescent eyes, sunflower accessories, pastel yellow color scheme, warm soft lineart, joyful expression, kawaii style"
+    }
+  },
+  {
+    "id": "angryping",
+    "name": "아자핑",
+    "thumbnail": "/thumbnails/angryping.png",
+    "description": "열정적이고 에너지 넘치는 빨간색 캐릭터. 불꽃 장식.",
+    "style": {
+      "dominant_colors": ["#FF4500", "#FF6347", "#FFF5EE"],
+      "eye_style": "불꽃이 타오르는 열정적인 눈",
+      "line_style": "역동적인 외곽선",
+      "background": "파스텔 오렌지-레드 배경, 불꽃 패턴",
+      "prompt_keywords": "cute chibi character, passionate fiery eyes, flame-shaped accessories, pastel red-orange color scheme, dynamic lineart, energetic pose, kawaii style"
+    }
+  },
+  {
+    "id": "sadping",
+    "name": "무루핑",
+    "thumbnail": "/thumbnails/sadping.png",
+    "description": "감성적이고 조용한 보라색 캐릭터. 물방울 장식.",
+    "style": {
+      "dominant_colors": ["#9370DB", "#E6E6FA", "#F8F8FF"],
+      "eye_style": "깊고 촉촉한 큰 눈",
+      "line_style": "섬세하고 가느다란 외곽선",
+      "background": "파스텔 라벤더 배경, 물방울 패턴",
+      "prompt_keywords": "cute chibi character, deep emotional big eyes, teardrop-shaped accessories, pastel lavender color scheme, delicate thin lineart, gentle quiet pose, kawaii style"
+    }
+  }
+]
