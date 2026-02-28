@@ -20,7 +20,7 @@ function runPython(scriptPath: string, args: string[]): Promise<string> {
     execFile(
       PYTHON,
       [scriptPath, ...args],
-      { maxBuffer: 10 * 1024 * 1024, timeout: 120_000 },
+      { maxBuffer: 10 * 1024 * 1024, timeout: 120_000, env: { ...process.env, PYTHONIOENCODING: "utf-8" } },
       (error, stdout, stderr) => {
         if (stderr) console.error("[match.py stderr]", stderr);
         if (error) return reject(new Error(stderr || error.message));

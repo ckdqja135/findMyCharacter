@@ -20,17 +20,31 @@ interface MatchResult {
 const COLOR_MAP: Record<string, string> = {
   heartsping: "#FFB6C1",
   lolloping: "#87CEEB",
-  happyping: "#FFD700",
-  angryping: "#FF6347",
-  sadping: "#E6E6FA",
+  aingping: "#FF8080",
+  kikiping: "#FFD700",
+  Charlesping: "#4169E1",
+  Charmingping: "#00BFFF",
+  Flitterping: "#87CEEB",
+  Henryping: "#2E8B57",
+  Scrubping: "#00BFFF",
+  Shyping: "#9370DB",
+  Silkyping: "#FF1493",
+  Trotping: "#4169E1",
 };
 
 const EMOJI_MAP: Record<string, string> = {
   heartsping: "\u2764\ufe0f",
-  lolloping: "\u2b50",
-  happyping: "\ud83c\udf1e",
-  angryping: "\ud83d\udd25",
-  sadping: "\ud83d\udca7",
+  lolloping: "\ud83d\udc93",
+  aingping: "\ud83c\udf80",
+  kikiping: "\ud83c\udf6d",
+  Charlesping: "\ud83e\udd34",
+  Charmingping: "\ud83c\udf80",
+  Flitterping: "\u2728",
+  Henryping: "\ud83d\udc51",
+  Scrubping: "\ud83d\udcab",
+  Shyping: "\ud83c\udf3c",
+  Silkyping: "\ud83d\udc8e",
+  Trotping: "\ud83d\udd76\ufe0f",
 };
 
 type Step = "upload" | "matching" | "matched" | "generating" | "done";
@@ -229,7 +243,20 @@ export default function Home() {
                       background: COLOR_MAP[char.id] || "#ddd",
                     }}
                   >
-                    {EMOJI_MAP[char.id] || "?"}
+                    {char.thumbnail ? (
+                      <img
+                        src={char.thumbnail}
+                        alt={char.name}
+                        style={{
+                          width: "100%",
+                          height: "100%",
+                          objectFit: "cover",
+                          borderRadius: "inherit",
+                        }}
+                      />
+                    ) : (
+                      EMOJI_MAP[char.id] || "?"
+                    )}
                   </div>
                   <p className="name">{char.name}</p>
                   <p className="score">

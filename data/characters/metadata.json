@@ -3,7 +3,7 @@
     "id": "heartsping",
     "name": "하츄핑",
     "thumbnail": "/thumbnails/heartsping.png",
-    "description": "사랑스럽고 밝은 분홍색 캐릭터. 하트 모양 장식.",
+    "description": "사랑스럽고 밝은 분홍색 캐릭터. 하트 모양 장식과 티아라를 착용.",
     "style": {
       "dominant_colors": ["#FF69B4", "#FFB6C1", "#FFF0F5"],
       "eye_style": "큰 반짝이는 눈, 하트 하이라이트",
@@ -16,52 +16,143 @@
     "id": "lolloping",
     "name": "바로핑",
     "thumbnail": "/thumbnails/lolloping.png",
-    "description": "정의감 넘치는 파란색 캐릭터. 별 모양 장식.",
+    "description": "지적이고 차분한 하늘색 캐릭터. 안경과 리본, 구름 장식.",
     "style": {
-      "dominant_colors": ["#4169E1", "#87CEEB", "#F0F8FF"],
-      "eye_style": "날카롭고 용감한 눈",
-      "line_style": "깔끔한 직선적 외곽선",
-      "background": "파스텔 블루 배경, 별 패턴",
-      "prompt_keywords": "cute chibi character, determined bright eyes, star-shaped accessories, pastel blue color scheme, clean lineart, brave heroic pose, kawaii style"
+      "dominant_colors": ["#87CEEB", "#ADD8E6", "#F0F8FF"],
+      "eye_style": "크고 둥근 초록빛 눈, 안경 착용",
+      "line_style": "깔끔한 부드러운 외곽선",
+      "background": "파스텔 블루 배경, 구름 패턴",
+      "prompt_keywords": "cute chibi character, big round green eyes, glasses, blue ribbon, cloud accessories, pastel sky blue color scheme, clean lineart, intellectual calm pose, kawaii style"
     }
   },
   {
-    "id": "happyping",
-    "name": "해핑",
-    "thumbnail": "/thumbnails/happyping.png",
-    "description": "항상 웃고 있는 노란색 캐릭터. 해바라기 장식.",
+    "id": "aingping",
+    "name": "아잉핑",
+    "thumbnail": "/thumbnails/aingping.png",
+    "description": "귀엽고 애교 넘치는 캐릭터. 큰 분홍 리본과 하트 꼬리.",
     "style": {
-      "dominant_colors": ["#FFD700", "#FFF8DC", "#FFFACD"],
-      "eye_style": "초승달 모양 웃는 눈",
-      "line_style": "부드럽고 따뜻한 외곽선",
-      "background": "파스텔 옐로우 배경, 꽃 패턴",
-      "prompt_keywords": "cute chibi character, happy smiling crescent eyes, sunflower accessories, pastel yellow color scheme, warm soft lineart, joyful expression, kawaii style"
+      "dominant_colors": ["#FF8080", "#FFD700", "#FFF5EE"],
+      "eye_style": "크고 반짝이는 갈색 눈",
+      "line_style": "부드럽고 동글동글한 외곽선",
+      "background": "파스텔 코랄 배경, 리본 패턴",
+      "prompt_keywords": "cute chibi character, big sparkling brown eyes, large pink bow, heart-shaped tail, yellow ribbon accessories, pastel coral color scheme, soft round lineart, adorable aegyo pose, kawaii style"
     }
   },
   {
-    "id": "angryping",
-    "name": "아자핑",
-    "thumbnail": "/thumbnails/angryping.png",
-    "description": "열정적이고 에너지 넘치는 빨간색 캐릭터. 불꽃 장식.",
+    "id": "kikiping",
+    "name": "키키핑",
+    "thumbnail": "/thumbnails/kikiping.png",
+    "description": "장난기 넘치는 노란색-하늘색 캐릭터. 롤리팝과 뿔 장식.",
     "style": {
-      "dominant_colors": ["#FF4500", "#FF6347", "#FFF5EE"],
-      "eye_style": "불꽃이 타오르는 열정적인 눈",
-      "line_style": "역동적인 외곽선",
-      "background": "파스텔 오렌지-레드 배경, 불꽃 패턴",
-      "prompt_keywords": "cute chibi character, passionate fiery eyes, flame-shaped accessories, pastel red-orange color scheme, dynamic lineart, energetic pose, kawaii style"
+      "dominant_colors": ["#00BFFF", "#FFD700", "#FFFACD"],
+      "eye_style": "짓궂은 초록빛 눈",
+      "line_style": "활발한 둥근 외곽선",
+      "background": "파스텔 옐로우-블루 배경, 캔디 패턴",
+      "prompt_keywords": "cute chibi character, mischievous green eyes, horn accessory, lollipop, sky blue and yellow color scheme, playful energetic pose, candy theme, kawaii style"
     }
   },
   {
-    "id": "sadping",
-    "name": "무루핑",
-    "thumbnail": "/thumbnails/sadping.png",
-    "description": "감성적이고 조용한 보라색 캐릭터. 물방울 장식.",
+    "id": "Charlesping",
+    "name": "찰스핑",
+    "thumbnail": "/thumbnails/Charlesping.png",
+    "description": "왕자 같은 금발 캐릭터. 왕관과 파란 망토 착용.",
     "style": {
-      "dominant_colors": ["#9370DB", "#E6E6FA", "#F8F8FF"],
-      "eye_style": "깊고 촉촉한 큰 눈",
+      "dominant_colors": ["#4169E1", "#FFD700", "#F0F8FF"],
+      "eye_style": "크고 맑은 파란 눈",
+      "line_style": "깔끔하고 세련된 외곽선",
+      "background": "파스텔 블루-골드 배경, 별 패턴",
+      "prompt_keywords": "cute chibi character, big clear blue eyes, golden crown, blue royal cape, blonde hair, star wand, noble prince aesthetic, pastel blue and gold color scheme, clean lineart, kawaii style"
+    }
+  },
+  {
+    "id": "Charmingping",
+    "name": "차밍핑",
+    "thumbnail": "/thumbnails/Charmingping.png",
+    "description": "매력적인 금발 캐릭터. 파란 리본 머리띠와 하늘색 드레스.",
+    "style": {
+      "dominant_colors": ["#00BFFF", "#FFD700", "#F5F5FF"],
+      "eye_style": "크고 빛나는 파란 눈",
+      "line_style": "우아하고 부드러운 외곽선",
+      "background": "파스텔 블루 배경, 리본 패턴",
+      "prompt_keywords": "cute chibi character, big shining blue eyes, blue ribbon headband, tiara, blonde hair, light blue dress, elegant charming pose, pastel blue color scheme, soft lineart, kawaii style"
+    }
+  },
+  {
+    "id": "Flitterping",
+    "name": "플리터핑",
+    "thumbnail": "/thumbnails/Flitterping.png",
+    "description": "우아하고 신비로운 하늘색 머리 캐릭터. 핑크 리본과 티아라.",
+    "style": {
+      "dominant_colors": ["#87CEEB", "#FFB6C1", "#F0F8FF"],
+      "eye_style": "큰 보라빛 윙크 눈",
+      "line_style": "부드럽고 우아한 외곽선",
+      "background": "파스텔 스카이블루-핑크 배경, 하트 패턴",
+      "prompt_keywords": "cute chibi character, big purple winking eye, sky blue hair, pink bow, tiara, white dress, graceful elegant pose, pastel sky blue and pink color scheme, soft lineart, kawaii style"
+    }
+  },
+  {
+    "id": "Henryping",
+    "name": "헨리핑",
+    "thumbnail": "/thumbnails/Henryping.png",
+    "description": "당당하고 카리스마 있는 초록 머리 캐릭터. 왕관과 우산, 왕실 망토.",
+    "style": {
+      "dominant_colors": ["#2E8B57", "#FFD700", "#F0FFF0"],
+      "eye_style": "크고 자신감 넘치는 파란 눈",
+      "line_style": "힘 있고 선명한 외곽선",
+      "background": "파스텔 그린-골드 배경, 왕관 패턴",
+      "prompt_keywords": "cute chibi character, big confident blue eyes, green hair, golden crown, royal cape, umbrella, regal charismatic pose, pastel green and gold color scheme, bold lineart, kawaii style"
+    }
+  },
+  {
+    "id": "Scrubping",
+    "name": "깨끗핑",
+    "thumbnail": "/thumbnails/Scrubping.png",
+    "description": "깨끗하고 화사한 캐릭터. 하늘색-금발 머리와 티아라, 드라이어.",
+    "style": {
+      "dominant_colors": ["#00BFFF", "#FFD700", "#F5F5FF"],
+      "eye_style": "크고 반짝이는 파란 눈",
+      "line_style": "깔끔하고 반짝이는 외곽선",
+      "background": "파스텔 블루-골드 배경, 반짝이 패턴",
+      "prompt_keywords": "cute chibi character, big sparkling blue eyes, sky blue and blonde hair, tiara, hair dryer accessory, yellow dress, clean sparkly aesthetic, pastel blue and gold color scheme, clean lineart, kawaii style"
+    }
+  },
+  {
+    "id": "Shyping",
+    "name": "샤이핑",
+    "thumbnail": "/thumbnails/Shyping.png",
+    "description": "수줍고 조용한 보라색 머리 캐릭터. 꽃 장식과 당근.",
+    "style": {
+      "dominant_colors": ["#9370DB", "#FFD700", "#F8F8FF"],
+      "eye_style": "깊고 촉촉한 큰 보라색 눈",
       "line_style": "섬세하고 가느다란 외곽선",
-      "background": "파스텔 라벤더 배경, 물방울 패턴",
-      "prompt_keywords": "cute chibi character, deep emotional big eyes, teardrop-shaped accessories, pastel lavender color scheme, delicate thin lineart, gentle quiet pose, kawaii style"
+      "background": "파스텔 라벤더 배경, 꽃 패턴",
+      "prompt_keywords": "cute chibi character, deep gentle big purple eyes, purple hair, flower accessory, carrot, shy timid pose, pastel lavender color scheme, delicate thin lineart, kawaii style"
+    }
+  },
+  {
+    "id": "Silkyping",
+    "name": "실키핑",
+    "thumbnail": "/thumbnails/Silkyping.png",
+    "description": "화려하고 글래머러스한 핫핑크 머리 캐릭터. 티아라와 진주 목걸이.",
+    "style": {
+      "dominant_colors": ["#FF1493", "#FFB6C1", "#FFF0F5"],
+      "eye_style": "크고 매혹적인 보라색 눈",
+      "line_style": "반짝이고 화려한 외곽선",
+      "background": "파스텔 핫핑크 배경, 반짝이 패턴",
+      "prompt_keywords": "cute chibi character, big glamorous purple eyes, hot pink long hair, braided hair, tiara, pearl necklace, sparkly pink dress, glamorous fabulous pose, pastel hot pink color scheme, glittery lineart, kawaii style"
+    }
+  },
+  {
+    "id": "Trotping",
+    "name": "또로핑",
+    "thumbnail": "/thumbnails/Trotping.png",
+    "description": "시크하고 쿨한 파란 머리 캐릭터. 왕관, 선글라스, 마이크.",
+    "style": {
+      "dominant_colors": ["#4169E1", "#FF1493", "#F0F0F0"],
+      "eye_style": "선글라스로 가려진 쿨한 눈",
+      "line_style": "힘 있고 스타일리시한 외곽선",
+      "background": "파스텔 블루-핑크 배경, 스타 패턴",
+      "prompt_keywords": "cute chibi character, cool sunglasses, blue sparkly hair, golden crown, microphone, pink outfit, black pants, confident cool pose, pastel blue and pink color scheme, stylish bold lineart, kawaii style"
     }
   }
 ]

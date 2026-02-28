@@ -24,6 +24,7 @@ function runPython(scriptPath: string, args: string[]): Promise<string> {
       {
         maxBuffer: 50 * 1024 * 1024,  // 50MB (base64 이미지 포함)
         timeout: 600_000,              // 10분 (CPU 생성 시 오래 걸림)
+        env: { ...process.env, PYTHONIOENCODING: "utf-8" },
       },
       (error, stdout, stderr) => {
         if (stderr) console.error("[generate.py stderr]", stderr);
